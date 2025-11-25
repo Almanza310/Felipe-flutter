@@ -1,6 +1,6 @@
 # Random User Lab
 
-A Flutter application that displays user profiles with static data. The app allows you to cycle through multiple user profiles.
+A Flutter application that displays random user profiles from the Random User API. The app consumes the API https://randomuser.me/api/ and displays user information.
 
 ## Features
 
@@ -11,8 +11,8 @@ A Flutter application that displays user profiles with static data. The app allo
   - Phone number
   - City
   - Country
-- Cycle through multiple profiles using a button
-- Support for static profile data
+- Fetch new random users from the API
+- Support for loading states and error handling
 
 ## Getting Started
 
@@ -30,7 +30,7 @@ samples, guidance on mobile development, and a full API reference.
 
 ## Project Structure
 
-- `lib/main.dart` - Main application code with UI and profile management
+- `lib/main.dart` - Main application code with UI and API consumption
 - `lib/random_user.dart` - User model class
 - `assets/images/` - Profile images
 
